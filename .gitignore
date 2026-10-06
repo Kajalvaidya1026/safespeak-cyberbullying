@@ -1,0 +1,26 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.eslintcache
+
+# Backend
+backend/target/
+backend/*.iml
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# Machine Learning Service
+ml-service/venv/
+ml-service/env/
+ml-service/__pycache__/
+ml-service/.pytest_cache/
+ml-service/*.pyc
+
+# IDEs and OS
+.idea/
+.vscode/
+*.swp
+*.DS_Store
+Thumbs.db
