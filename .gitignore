@@ -13,8 +13,11 @@ backend/mvnw.cmd
 
 # Machine Learning Service
 ml-service/venv/
+ml-service/.venv/
 ml-service/env/
 ml-service/__pycache__/
+**/__pycache__/
+*.pyc
 ml-service/.pytest_cache/
 ml-service/*.pyc
 
